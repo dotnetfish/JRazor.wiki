@@ -14,6 +14,7 @@
 ```java
 @if(booleanVar){
 //block code here
+//...
 }
 
 ```
@@ -23,6 +24,7 @@
 ```java
 @while(condition){
 //block code here
+//...
 }
 ```
 
@@ -30,8 +32,16 @@
 
 AutoCloseable block
 ```java
-@try(){
+@try(AutoCloseable ac=new AutoCloseabeClass()){
+//...
+}
+```
 
++ @for block
+
+```java
+@for(String str :strs){
+//...
 }
 ```
 
