@@ -1,4 +1,5 @@
-```java html
+```html
+
 @import java.util.Date;
 @section scripts{
 <script src="jquery.js" type="text/javascript"/></script>
