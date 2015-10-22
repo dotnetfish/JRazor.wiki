@@ -2,7 +2,7 @@
 ## Code block
   Code block  starts with @{ and ends with } or start @Keywork{ and ends with }
 
-+@ code block
++ @ code block
  it looks like
 ```java
 @{
@@ -10,7 +10,7 @@
 }
 ```
 
-+@if block
++ @if block
 ```java
 @if(booleanVar){
 //block code here
@@ -18,7 +18,7 @@
 
 ```
 
-+@while block
++ @while block
 
 ```java
 @while(condition){
@@ -26,7 +26,7 @@
 }
 ```
 
-+@try block
++ @try block
 
 AutoCloseable block
 ```java
@@ -35,7 +35,7 @@ AutoCloseable block
 }
 ```
 
-+html block
++ html block
 
 ```html
 <text>
@@ -43,13 +43,13 @@ AutoCloseable block
 </text>
 ```
 
-+render variant
++ render variant
 
 ```java
 @variant
 ```
 
-+render text in a line
++ render text in a line
 
 ```java
 @:hello
