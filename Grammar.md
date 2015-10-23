@@ -64,3 +64,29 @@ AutoCloseable block
 ```java
 @:hello
 ```
+
+## layout
+you can define a layout frame for every template page,what you need to do just set a layout path
+
+```java
+layout="~/views/shared/_layout.jhtml";
+```
+## startPage
+JRazor would look up every template file named “_startpage” in the hiberys path
+so you can do something in _startpage template for the other pages in the directory and it's sub directory
+for example, you got a path like this:
+> views
+>> home
+>>> index.jhtml <br>
+>>> about.jhtml <br>
+>>> _startpage.jhtml //startpage2 <br>
+ 
+>> article <br>
+>>> list.jhtml <br>
+>>> detail.jhtml <br>
+ 
+>> _startpage.jhtml //startpage1 <br>
+
+then the startpage1 would apply to every template file in views and startpage2 will only be apply to template file in home directory.
+
+
