@@ -30,7 +30,7 @@
 
 + @try block
 
-AutoCloseable block
+AutoCloseable block only java 8 and later
 ```java
 @try(AutoCloseable ac=new AutoCloseabeClass()){
 //...
@@ -72,9 +72,9 @@ you can define a layout frame for every template page,what you need to do just s
 layout="~/views/shared/_layout.jhtml";
 ```
 ## startPage
-JRazor would look up every template file named “_startpage” in the hiberys path
-so you can do something in _startpage template for the other pages in the directory and it's sub directory
-for example, you got a path like this:
+JRazor would look up every template file named “_startpage” in the  directory hierarchy 
+so you can do something in _startpage template for the other pages in the directory and it's sub directory. <br>
+for example, your directory hierarchy looks like this:
 > views
 >> home
 >>> index.jhtml <br>
@@ -87,6 +87,5 @@ for example, you got a path like this:
  
 >> _startpage.jhtml //startpage1 <br>
 
-then the startpage1 would apply to every template file in views and startpage2 will only be apply to template file in home directory.
-
+then the startpage1 would apply to every template files in views and startpage2 will only be applied to template files in home directory.
 
